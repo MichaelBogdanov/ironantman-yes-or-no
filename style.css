@@ -1,0 +1,24 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    background-image:url("   https://avatars.mds.yandex.net/i?id=5706b8852e0eaa73989665cd46232189_l-4887927-images-thumbs&n=13");
+    background-size: cover;
+}
+
+input,button{
+    padding: 10px;
+    margin: 10px;
+    font-size: 16;
+
+}
+#ag{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
